@@ -1,2 +1,13 @@
 # vckit-builds
-Test builds of VCkit
+
+Test builds of the VCkit 3DS runners, installed by QR code (FBI or 3dsDL).
+
+| Build | File | Source |
+|---|---|---|
+| WonderSwan runner 0.3.1 | `ws/vckit-ws-runner-0.3.1.cia` | `source/vckit-source-3d241a3.zip` |
+| Game Boy runner 0.2.9 | `gb/vckit-gb-runner-0.2.9.cia` | `source/vckit-source-3d241a3.zip` |
+
+These are test builds: expect bugs. No ROMs are included; the runners read games from `sdmc:/ROMs/ws` and `sdmc:/ROMs/gb`.
+
+The runners are free software under GPL-2.0-or-later. Each build lists the source zip it was built from,
+which includes the license and the upstream core sources (Gambatte, Beetle WonderSwan).
