@@ -4,6 +4,7 @@ Test builds of the VCkit 3DS runners, installed by QR code (FBI or 3dsDL).
 
 | Build | File | Source |
 |---|---|---|
+| PS1: BreadBox VCkit 0.9.6.3 | `ps1/breadbox-vckit-0.9.6.3.cia` | `source/breadbox-vckit-source-ef7acb5.zip` |
 | PS1: BreadBox VCkit 0.9.6.2 | `ps1/breadbox-vckit-0.9.6.2.cia` | `source/breadbox-vckit-source-bd008fc.zip` |
 | PS1: BreadBox VCkit 0.9.6.1 (curvature test) | `ps1/breadbox-vckit-0.9.6.1.cia` | `source/breadbox-vckit-source-3937b50.zip` |
 | Game Boy runner 0.2.15 | `gb/vckit-gb-runner-0.2.15.cia` | `source/vckit-source-134ad25.zip` |
