@@ -4,6 +4,7 @@ Test builds of the VCkit 3DS runners, installed by QR code (FBI or 3dsDL).
 
 | Build | File | Source |
 |---|---|---|
+| GBA: VCkit GBA 0.1.0 (engine test) | `gba/vckit-gba-0.1.0.cia` | `source/vckit-gba-source-5f658f7.zip` |
 | GB: VCkit GB 0.1.0 (engine test) | `gb/vckit-gb-0.1.0.cia` | `source/vckit-gb-source-4dd3532.zip` |
 | PS1: VCkit PS1 0.1.1 (engine test) | `ps1/vckit-ps1-0.1.1.cia` | `source/vckit-ps1-source-29f7205.zip` |
 | PS1: VCkit PS1 0.1.0 (engine test) | `ps1/vckit-ps1-0.1.0.cia` | `source/vckit-ps1-source-ca6fc6b.zip` |
