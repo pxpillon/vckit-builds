@@ -4,6 +4,7 @@ Test builds of the VCkit 3DS runners, installed by QR code (FBI or 3dsDL).
 
 | Build | File | Source |
 |---|---|---|
+| AGB: VCkit AGB 0.1.0 (engine test) | `agb/vckit-agb-0.1.0.cia` | `source/vckit-agb-source-e814fed.zip` |
 | SNES: VCkit SNES 0.1.1 (engine test) | `snes/vckit-snes-0.1.1.cia` | `source/vckit-snes-source-ac9c162.zip` |
 | SNES: VCkit SNES 0.1.0 (engine test) | `snes/vckit-snes-0.1.0.cia` | `source/vckit-snes-source-debc390.zip` |
 | NES: VCkit NES 0.1.0 (engine test) | `nes/vckit-nes-0.1.0.cia` | `source/vckit-nes-source-a4fbbbf.zip` |
