@@ -4,6 +4,7 @@ Test builds of the VCkit 3DS runners, installed by QR code (FBI or 3dsDL).
 
 | Build | File | Source |
 |---|---|---|
+| SNES: VCkit SNES 0.1.0 (engine test) | `snes/vckit-snes-0.1.0.cia` | `source/vckit-snes-source-debc390.zip` |
 | NES: VCkit NES 0.1.0 (engine test) | `nes/vckit-nes-0.1.0.cia` | `source/vckit-nes-source-a4fbbbf.zip` |
 | GBA: VCkit GBA 0.1.0 (engine test) | `gba/vckit-gba-0.1.0.cia` | `source/vckit-gba-source-5f658f7.zip` |
 | GB: VCkit GB 0.1.0 (engine test) | `gb/vckit-gb-0.1.0.cia` | `source/vckit-gb-source-4dd3532.zip` |
@@ -31,5 +32,8 @@ Test builds of the VCkit 3DS runners, installed by QR code (FBI or 3dsDL).
 
 These are test builds: expect bugs. No ROMs are included; the runners read games from `sdmc:/ROMs/ws` and `sdmc:/ROMs/gb`.
 
-The runners are free software under GPL-2.0-or-later. Each build lists the source zip it was built from,
+**VCkit SNES is different:** it is Snes9x for 3DS (Snes9x team, bubble2k16, matbo87), free for **non-commercial use only**. Its licence is in its
+source zip (`LICENSE.md`, `source/Snes9x/copyright.h`) and inside the CIA. It is a separate program and shares no code with the GPL ones.
+
+All the others are free software under GPL-2.0-or-later. Each build lists the source zip it was built from,
 which includes the license and the upstream core sources (Gambatte, Beetle WonderSwan).
