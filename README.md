@@ -4,6 +4,7 @@ Test builds of the VCkit 3DS runners, installed by QR code (FBI or 3dsDL).
 
 | Build | File | Source |
 |---|---|---|
+| GB: VCkit GB 0.2.12 (test) | `gb/vckit-gb-0.2.12.cia` | `source/vckit-gb-source-c2bc233.zip` |
 | GB: VCkit GB 0.2.11 (test) | `gb/vckit-gb-0.2.11.cia` | `source/vckit-gb-source-5f92048.zip` |
 | GB: VCkit GB 0.2.10 (test) | `gb/vckit-gb-0.2.10.cia` | `source/vckit-gb-source-573e865.zip` |
 | GB: VCkit GB 0.2.9 (test) | `gb/vckit-gb-0.2.9.cia` | `source/vckit-gb-source-f9710e2.zip` |
