@@ -60,23 +60,20 @@ Test builds of the VCkit 3DS runners, installed by QR code (FBI or 3dsDL).
 | PS1: BreadBox VCkit 0.9.6.3 | `ps1/breadbox-vckit-0.9.6.3.cia` | `source/breadbox-vckit-source-ef7acb5.zip` |
 | PS1: BreadBox VCkit 0.9.6.2 | `ps1/breadbox-vckit-0.9.6.2.cia` | `source/breadbox-vckit-source-bd008fc.zip` |
 | PS1: BreadBox VCkit 0.9.6.1 (curvature test) | `ps1/breadbox-vckit-0.9.6.1.cia` | `source/breadbox-vckit-source-3937b50.zip` |
-| Game Boy runner 0.2.15 | `gb/vckit-gb-runner-0.2.15.cia` | `source/vckit-source-134ad25.zip` |
-| Game Boy runner 0.2.14 | `gb/vckit-gb-runner-0.2.14.cia` | `source/vckit-source-32325c5.zip` |
-| Game Boy runner 0.2.13 | `gb/vckit-gb-runner-0.2.13.cia` | `source/vckit-source-57ec58b.zip` |
-| Game Boy runner 0.2.12 | `gb/vckit-gb-runner-0.2.12.cia` | `source/vckit-source-ca4dbd9.zip` |
-| Game Boy runner 0.2.11 | `gb/vckit-gb-runner-0.2.11.cia` | `source/vckit-source-d17d5d3.zip` |
-| Game Boy runner 0.2.10 | `gb/vckit-gb-runner-0.2.10.cia` | `source/vckit-source-8743b4c.zip` |
 | WonderSwan runner 0.3.5 | `ws/vckit-ws-runner-0.3.5.cia` | `source/vckit-source-785bd22.zip` |
 | WonderSwan runner 0.3.4 | `ws/vckit-ws-runner-0.3.4.cia` | `source/vckit-source-96e3b7d.zip` |
 | WonderSwan runner 0.3.3 | `ws/vckit-ws-runner-0.3.3.cia` | `source/vckit-source-0d807a2.zip` |
 | WonderSwan runner 0.3.2 | `ws/vckit-ws-runner-0.3.2.cia` | `source/vckit-source-a011d86.zip` |
 | WonderSwan runner 0.3.1 | `ws/vckit-ws-runner-0.3.1.cia` | `source/vckit-source-3d241a3.zip` |
-| Game Boy runner 0.2.9 | `gb/vckit-gb-runner-0.2.9.cia` | `source/vckit-source-3d241a3.zip` |
 
 These are test builds: expect bugs. No ROMs are included; the runners read games from `sdmc:/ROMs/ws` and `sdmc:/ROMs/gb`.
 
 **VCkit SNES is different:** it is Snes9x for 3DS (Snes9x team, bubble2k16, matbo87), free for **non-commercial use only**. Its licence is in its
 source zip (`LICENSE.md`, `source/Snes9x/copyright.h`) and inside the CIA. It is a separate program and shares no code with the GPL ones.
 
-All the others are free software under GPL-2.0-or-later. Each build lists the source zip it was built from,
-which includes the license and the upstream core sources (Gambatte, Beetle WonderSwan).
+**AGB** (open_agb_firm) and **TAMA** (tamagotchi-libretro) are free software under GPL-3.0. **GB, NES and GBA** are under GPL-2.0, **PS1 and
+WonderSwan** under GPL-2.0-or-later. Each build lists the source zip it was built from, which includes the license and the source of the
+emulator it uses.
+
+The old Game Boy runner (0.2.9 to 0.2.15) was taken down: it had a sound part whose license (GPL-3.0) doesn't go with Gambatte's (GPL-2.0).
+VCkit GB replaces it. Its source zips stay in `source/`.
